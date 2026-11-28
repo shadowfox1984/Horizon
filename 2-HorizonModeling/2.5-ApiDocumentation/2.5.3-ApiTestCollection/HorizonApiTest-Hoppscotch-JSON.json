@@ -6350,59 +6350,6 @@
             },
             {
               "v": "17",
-              "name": "S020808 - GetComboListOfFileExtension",
-              "method": "GET",
-              "endpoint": "<<baseUrl>>/basic/fileExtension/getComboList",
-              "params": [],
-              "headers": [],
-              "preRequestScript": "",
-              "testScript": "",
-              "auth": {
-                "authType": "bearer",
-                "token": "<<jwtToken>>",
-                "authActive": true
-              },
-              "body": {
-                "contentType": null,
-                "body": null
-              },
-              "requestVariables": [],
-              "responses": {
-                "Successful response": {
-                  "name": "Successful response",
-                  "originalRequest": {
-                    "v": "6",
-                    "name": "S020808 - GetComboListOfFileExtension",
-                    "method": "GET",
-                    "endpoint": "<<baseUrl>>/basic/fileExtension/getComboList",
-                    "headers": [],
-                    "params": [],
-                    "body": {
-                      "contentType": null,
-                      "body": null
-                    },
-                    "auth": {
-                      "authType": "bearer",
-                      "token": "<<jwtToken>>",
-                      "authActive": true
-                    },
-                    "requestVariables": []
-                  },
-                  "status": "OK",
-                  "code": 200,
-                  "headers": [
-                    {
-                      "key": "content-type",
-                      "value": "application/json"
-                    }
-                  ],
-                  "body": ""
-                }
-              },
-              "description": null
-            },
-            {
-              "v": "17",
               "name": "S020807 - GetAllFileExtension",
               "method": "GET",
               "endpoint": "https://[MainDomian]/api/basic/educationLevel/getAll",
@@ -6458,6 +6405,59 @@
               },
               "requestVariables": [],
               "responses": {},
+              "description": null
+            },
+            {
+              "v": "17",
+              "name": "S020808 - GetComboListOfFileExtension",
+              "method": "GET",
+              "endpoint": "<<baseUrl>>/basic/fileExtension/getComboList",
+              "params": [],
+              "headers": [],
+              "preRequestScript": "",
+              "testScript": "",
+              "auth": {
+                "authType": "bearer",
+                "token": "<<jwtToken>>",
+                "authActive": true
+              },
+              "body": {
+                "contentType": null,
+                "body": null
+              },
+              "requestVariables": [],
+              "responses": {
+                "Successful response": {
+                  "name": "Successful response",
+                  "originalRequest": {
+                    "v": "6",
+                    "name": "S020808 - GetComboListOfFileExtension",
+                    "method": "GET",
+                    "endpoint": "<<baseUrl>>/basic/fileExtension/getComboList",
+                    "headers": [],
+                    "params": [],
+                    "body": {
+                      "contentType": null,
+                      "body": null
+                    },
+                    "auth": {
+                      "authType": "bearer",
+                      "token": "<<jwtToken>>",
+                      "authActive": true
+                    },
+                    "requestVariables": []
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "headers": [
+                    {
+                      "key": "content-type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "body": ""
+                }
+              },
               "description": null
             }
           ],

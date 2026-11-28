@@ -3179,25 +3179,6 @@
         ]
       }
     },
-    "/basic/fileExtension/getComboList": {
-      "get": {
-        "summary": "S020808 - GetComboListOfFileExtension",
-        "responses": {
-          "200": {
-            "description": "Successful response"
-          }
-        },
-        "operationId": "S020808___GetComboListOfFileExtension",
-        "tags": [
-          "S02- Basic/S0208 - FileExtension"
-        ],
-        "security": [
-          {
-            "bearerAuth": []
-          }
-        ]
-      }
-    },
     "/https://[MainDomian]/api/basic/educationLevel/getAll": {
       "get": {
         "summary": "S020807 - GetAllFileExtension",
@@ -3259,6 +3240,25 @@
             },
             "example": "desc(fieldName)"
           }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ]
+      }
+    },
+    "/basic/fileExtension/getComboList": {
+      "get": {
+        "summary": "S020808 - GetComboListOfFileExtension",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "S020808___GetComboListOfFileExtension",
+        "tags": [
+          "S02- Basic/S0208 - FileExtension"
         ],
         "security": [
           {
