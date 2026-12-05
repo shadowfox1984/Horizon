@@ -8991,6 +8991,23 @@
             "bearerAuth": []
           }
         ]
+      },
+      "get": {
+        "summary": "S050706 - GetSpecificWorkflowStatus",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "S050706___GetSpecificWorkflowStatus",
+        "tags": [
+          "S05 - ProjectManagement/S0507 - WorkflowStatus"
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ]
       }
     },
     "/projectManagementworkflowStatus/[id]": {
@@ -9040,25 +9057,6 @@
           }
         },
         "operationId": "S050705___InactiveWorkflowStatus",
-        "tags": [
-          "S05 - ProjectManagement/S0507 - WorkflowStatus"
-        ],
-        "security": [
-          {
-            "bearerAuth": []
-          }
-        ]
-      }
-    },
-    "/projectManagement/projectWorkflowStatus/[id]": {
-      "get": {
-        "summary": "S050706 - GetSpecificWorkflowStatus",
-        "responses": {
-          "200": {
-            "description": "Successful response"
-          }
-        },
-        "operationId": "S050706___GetSpecificWorkflowStatus",
         "tags": [
           "S05 - ProjectManagement/S0507 - WorkflowStatus"
         ],
@@ -9683,7 +9681,7 @@
         ]
       }
     },
-    "/projectManagement/projectWorkflowProgress/getComboList": {
+    "/projectManagement/workflowProgress/getComboList": {
       "get": {
         "summary": "S050908 - GetComboListWorkflowProgress",
         "responses": {
