@@ -9638,7 +9638,7 @@
               },
               "body": {
                 "contentType": "application/json",
-                "body": "{\n  \"entity\": \"test\",\n  \"recordId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"FileBase64\": \"[base64String]\",\n  \"documentTypeId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\"\n}"
+                "body": "{\n  \"tableName\": \"test\",\n  \"fileBase64\": \"[base64String]\",\n  \"documentTypeId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"projectWorkflowId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\"\n}"
               },
               "requestVariables": [],
               "responses": {
@@ -9677,7 +9677,29 @@
             },
             {
               "v": "17",
-              "name": "S030102 - DocumentDelete",
+              "endpoint": "<<baseUrl>>/documentMangement/document/[id]",
+              "name": "S030102 - UpdateRecordId",
+              "params": [],
+              "headers": [],
+              "method": "PUT",
+              "auth": {
+                "authType": "bearer",
+                "authActive": true,
+                "token": "<<jwtToken>>"
+              },
+              "preRequestScript": "",
+              "testScript": "",
+              "body": {
+                "contentType": "application/json",
+                "body": "{\n  \"recordId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\"\n}"
+              },
+              "requestVariables": [],
+              "responses": {},
+              "description": null
+            },
+            {
+              "v": "17",
+              "name": "S030103 - DocumentDelete",
               "method": "DELETE",
               "endpoint": "<<baseUrl>>/documentMangement/document/[id]",
               "params": [],
@@ -9730,7 +9752,7 @@
             },
             {
               "v": "17",
-              "name": "S030103 - DocumentActive",
+              "name": "S030104 - DocumentActive",
               "method": "PUT",
               "endpoint": "<<baseUrl>>/documentMangement/document/active/[id]",
               "params": [],
@@ -9783,7 +9805,7 @@
             },
             {
               "v": "17",
-              "name": "S030104 - DocumentInactive",
+              "name": "S030105 - DocumentInactive",
               "method": "PUT",
               "endpoint": "<<baseUrl>>/documentMangement/document/inactive/[id]",
               "params": [],
@@ -9836,7 +9858,7 @@
             },
             {
               "v": "17",
-              "name": "S030105 - GetSpecificDocumentById",
+              "name": "S030106 - GetSpecificDocumentById",
               "method": "GET",
               "endpoint": "<<baseUrl>>/documentMangement/document/[id]",
               "params": [],
@@ -9889,65 +9911,12 @@
             },
             {
               "v": "17",
-              "name": "S030106 - GetDocumentListOfSpecificRecord",
-              "method": "GET",
-              "endpoint": "<<baseUrl>>/documentMangement/document/getDocumentList/[entity]/[recordId]",
-              "params": [],
-              "headers": [],
-              "preRequestScript": "",
-              "testScript": "",
-              "auth": {
-                "authType": "bearer",
-                "token": "<<jwtToken>>",
-                "authActive": true
-              },
-              "body": {
-                "contentType": null,
-                "body": null
-              },
-              "requestVariables": [],
-              "responses": {
-                "Successful response": {
-                  "name": "Successful response",
-                  "originalRequest": {
-                    "v": "6",
-                    "name": "S030106 - GetDocumentListOfSpecificRecord",
-                    "method": "GET",
-                    "endpoint": "<<baseUrl>>/documentMangement/document/getDocumentList/[entity]/[recordId]",
-                    "headers": [],
-                    "params": [],
-                    "body": {
-                      "contentType": null,
-                      "body": null
-                    },
-                    "auth": {
-                      "authType": "bearer",
-                      "token": "<<jwtToken>>",
-                      "authActive": true
-                    },
-                    "requestVariables": []
-                  },
-                  "status": "OK",
-                  "code": 200,
-                  "headers": [
-                    {
-                      "key": "content-type",
-                      "value": "application/json"
-                    }
-                  ],
-                  "body": ""
-                }
-              },
-              "description": null
-            },
-            {
-              "v": "17",
               "name": "S030107 - GetAllDocument",
               "method": "GET",
               "endpoint": "<<baseUrl>>/documentMangement/document/getAll",
               "params": [
                 {
-                  "key": "entity",
+                  "key": "tableName",
                   "value": "test",
                   "active": true,
                   "description": "optional"
@@ -9959,8 +9928,38 @@
                   "description": "optional"
                 },
                 {
+                  "key": "projectWorflowId",
+                  "value": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+                  "active": true,
+                  "description": "optional"
+                },
+                {
+                  "key": "fileName",
+                  "value": "test",
+                  "active": true,
+                  "description": "optional"
+                },
+                {
                   "key": "documentTypeId",
                   "value": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+                  "active": true,
+                  "description": "optional"
+                },
+                {
+                  "key": "documentTypeTitle",
+                  "value": "test",
+                  "active": true,
+                  "description": "optional"
+                },
+                {
+                  "key": "fileExtensionId",
+                  "value": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+                  "active": true,
+                  "description": "optional"
+                },
+                {
+                  "key": "fileExtensionTitle",
+                  "value": "test",
                   "active": true,
                   "description": "optional"
                 },

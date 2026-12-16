@@ -30,6 +30,7 @@ CREATE TYPE linkedIssueTypeEnum AS ENUM ('Blocks', 'RelatesTo', 'Duplicates', 'C
 CREATE TYPE questionnaireAduienceEnum AS ENUM ('Staffs', 'Customers', 'Stackholders', 'SeniorManagers');
 CREATE TYPE answerTypeEnum AS ENUM ('SignleChoice', 'MultiChoice', 'Description');
 CREATE TYPE issueChangeTypeEnum AS ENUM ('UpdateDate', 'ChangeStatus', 'ChangeResolution', 'Deactivation', 'Activation', 'ChangeAssignee', 'MoveToAnotherProject');
+CREATE TYPE tableNameEnum AS ENUM ('IssueAttachment', 'ProfileEducation', 'ProfileCertificate', 'ProjectMeeting', 'CostInvoice', 'CostPaymentReceipt', 'SalaryPaymentReceipt', 'StaffAdditionalPaymentReceipt', 'CustomerContract', 'CustomerContractPaymentReceipt');
 
 
 
@@ -420,9 +421,11 @@ CREATE TABLE UserManagement.ProfileGroup(
 );
 
 CREATE TABLE DocumentManagement.Document(
-    Id uuid NOT NULL DEFAULT gen_random_uuid(),  
-    TableId uuid NOT NULL,
-    TableName varchar(255) NOT NULL,
+    Id uuid NOT NULL DEFAULT gen_random_uuid(),
+    TableName tableNameEnum NOT NULL,
+	RecordId uuid,
+	ProjectWorkflowId uuid,
+	FileName varchar(255) NOT NULL,
 	FileAddress varchar(4000) NOT NULL,
 	DocumentTypeId uuid NOT NULL,
 	FileExtensionId uuid NOT NULL,

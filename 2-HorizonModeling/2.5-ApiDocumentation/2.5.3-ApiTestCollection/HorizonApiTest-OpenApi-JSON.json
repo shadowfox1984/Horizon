@@ -4707,10 +4707,10 @@
           "content": {
             "application/json": {
               "example": {
-                "entity": "test",
-                "recordId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
-                "FileBase64": "[base64String]",
-                "documentTypeId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51"
+                "tableName": "test",
+                "fileBase64": "[base64String]",
+                "documentTypeId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+                "projectWorkflowId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51"
               }
             }
           }
@@ -4723,14 +4723,40 @@
       }
     },
     "/documentMangement/document/[id]": {
-      "delete": {
-        "summary": "S030102 - DocumentDelete",
+      "put": {
+        "summary": "S030102 - UpdateRecordId",
         "responses": {
           "200": {
             "description": "Successful response"
           }
         },
-        "operationId": "S030102___DocumentDelete",
+        "operationId": "S030102___UpdateRecordId",
+        "tags": [
+          "S03 - DocumentManagement/S0301 - Document"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "example": {
+                "recordId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ]
+      },
+      "delete": {
+        "summary": "S030103 - DocumentDelete",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "S030103___DocumentDelete",
         "tags": [
           "S03 - DocumentManagement/S0301 - Document"
         ],
@@ -4741,13 +4767,13 @@
         ]
       },
       "get": {
-        "summary": "S030105 - GetSpecificDocumentById",
+        "summary": "S030106 - GetSpecificDocumentById",
         "responses": {
           "200": {
             "description": "Successful response"
           }
         },
-        "operationId": "S030105___GetSpecificDocumentById",
+        "operationId": "S030106___GetSpecificDocumentById",
         "tags": [
           "S03 - DocumentManagement/S0301 - Document"
         ],
@@ -4760,13 +4786,13 @@
     },
     "/documentMangement/document/active/[id]": {
       "put": {
-        "summary": "S030103 - DocumentActive",
+        "summary": "S030104 - DocumentActive",
         "responses": {
           "200": {
             "description": "Successful response"
           }
         },
-        "operationId": "S030103___DocumentActive",
+        "operationId": "S030104___DocumentActive",
         "tags": [
           "S03 - DocumentManagement/S0301 - Document"
         ],
@@ -4779,32 +4805,13 @@
     },
     "/documentMangement/document/inactive/[id]": {
       "put": {
-        "summary": "S030104 - DocumentInactive",
+        "summary": "S030105 - DocumentInactive",
         "responses": {
           "200": {
             "description": "Successful response"
           }
         },
-        "operationId": "S030104___DocumentInactive",
-        "tags": [
-          "S03 - DocumentManagement/S0301 - Document"
-        ],
-        "security": [
-          {
-            "bearerAuth": []
-          }
-        ]
-      }
-    },
-    "/documentMangement/document/getDocumentList/[entity]/[recordId]": {
-      "get": {
-        "summary": "S030106 - GetDocumentListOfSpecificRecord",
-        "responses": {
-          "200": {
-            "description": "Successful response"
-          }
-        },
-        "operationId": "S030106___GetDocumentListOfSpecificRecord",
+        "operationId": "S030105___DocumentInactive",
         "tags": [
           "S03 - DocumentManagement/S0301 - Document"
         ],
@@ -4829,7 +4836,7 @@
         ],
         "parameters": [
           {
-            "name": "entity",
+            "name": "tableName",
             "in": "query",
             "schema": {
               "type": "string"
@@ -4847,12 +4854,57 @@
             "description": "optional"
           },
           {
+            "name": "projectWorflowId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+            "description": "optional"
+          },
+          {
+            "name": "fileName",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "test",
+            "description": "optional"
+          },
+          {
             "name": "documentTypeId",
             "in": "query",
             "schema": {
               "type": "string"
             },
             "example": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+            "description": "optional"
+          },
+          {
+            "name": "documentTypeTitle",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "test",
+            "description": "optional"
+          },
+          {
+            "name": "fileExtensionId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+            "description": "optional"
+          },
+          {
+            "name": "fileExtensionTitle",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "example": "test",
             "description": "optional"
           },
           {
