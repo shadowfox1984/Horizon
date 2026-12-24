@@ -1,6 +1,6 @@
 /* 
 	Note: This script is created specifically for PostgreSQL database.
-	Last Version : 26.12.17
+	Last Version : 26.12.24
 	User Guide for Creating Database : 
 	1. Please create a database with "horizondb" name.
 	2. Open connection to created databse.
@@ -487,7 +487,6 @@ CREATE TABLE HumanResource.ProfileCertificate(
 	StartDate date,
 	EndDate date,
 	Description varchar(4000),
-	CertificateFileAddress varchar(4000),
     ActiveStatus activeStatusEnum NOT NULL DEFAULT 'Active',
     CreateDate timestamp NOT NULL DEFAULT NOW(),
 	CreatorId uuid NOT NULL,

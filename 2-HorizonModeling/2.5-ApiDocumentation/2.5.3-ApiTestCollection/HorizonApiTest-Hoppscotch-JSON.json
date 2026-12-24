@@ -9677,18 +9677,18 @@
             },
             {
               "v": "17",
-              "endpoint": "<<baseUrl>>/documentMangement/document/[id]",
               "name": "S030102 - UpdateRecordId",
+              "method": "PUT",
+              "endpoint": "<<baseUrl>>/documentMangement/document/[id]",
               "params": [],
               "headers": [],
-              "method": "PUT",
-              "auth": {
-                "authType": "bearer",
-                "authActive": true,
-                "token": "<<jwtToken>>"
-              },
               "preRequestScript": "",
               "testScript": "",
+              "auth": {
+                "authType": "bearer",
+                "token": "<<jwtToken>>",
+                "authActive": true
+              },
               "body": {
                 "contentType": "application/json",
                 "body": "{\n  \"recordId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\"\n}"
@@ -11230,7 +11230,7 @@
               },
               "body": {
                 "contentType": "application/json",
-                "body": "{\n  \"profileId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"educationLevelId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"documentId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"title\": \"test\",\n  \"collageName\": \"test\",\n  \"startDate\": \"2025-10-3\",\n  \"endDate\": \"2025-10-3\",\n  \"description\": \"test\",\n  \"certificateFileAddress\": \"test\"\n}"
+                "body": "{\n  \"profileId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"educationLevelId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"documentId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"title\": \"test\",\n  \"collageName\": \"test\",\n  \"startDate\": \"2025-10-3\",\n  \"endDate\": \"2025-10-3\",\n  \"description\": \"test\"\n}"
               },
               "requestVariables": [],
               "responses": {
@@ -11283,7 +11283,7 @@
               },
               "body": {
                 "contentType": "application/json",
-                "body": "{\n  \"profileId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"educationLevelId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"documentId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"title\": \"test\",\n  \"collageName\": \"test\",\n  \"startDate\": \"2025-10-3\",\n  \"endDate\": \"2025-10-3\",\n  \"description\": \"test\",\n  \"certificateFileAddress\": \"test\"\n}"
+                "body": "{\n  \"profileId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"educationLevelId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"documentId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"title\": \"test\",\n  \"collageName\": \"test\",\n  \"startDate\": \"2025-10-3\",\n  \"endDate\": \"2025-10-3\",\n  \"description\": \"test\"\n}"
               },
               "requestVariables": [],
               "responses": {

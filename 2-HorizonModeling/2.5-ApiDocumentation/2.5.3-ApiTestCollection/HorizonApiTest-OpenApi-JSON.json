@@ -5447,8 +5447,7 @@
                 "collageName": "test",
                 "startDate": "2025-10-3",
                 "endDate": "2025-10-3",
-                "description": "test",
-                "certificateFileAddress": "test"
+                "description": "test"
               }
             }
           }
@@ -5483,8 +5482,7 @@
                 "collageName": "test",
                 "startDate": "2025-10-3",
                 "endDate": "2025-10-3",
-                "description": "test",
-                "certificateFileAddress": "test"
+                "description": "test"
               }
             }
           }
