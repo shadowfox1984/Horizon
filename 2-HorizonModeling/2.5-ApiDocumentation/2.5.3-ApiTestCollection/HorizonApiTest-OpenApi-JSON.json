@@ -6309,7 +6309,7 @@
           "content": {
             "application/json": {
               "example": {
-                "contractTypeId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+                "staffContractTypeId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
                 "workingDay": "Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday",
                 "startTime": "08:00:00",
                 "endTime": "15:00:00",
@@ -6342,7 +6342,7 @@
           "content": {
             "application/json": {
               "example": {
-                "contractTypeId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
+                "staffContractTypeId": "d6eb621f-6dd0-4cdc-93f5-07f51b249b51",
                 "workingDay": "Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday",
                 "startTime": "08:00:00",
                 "endTime": "15:00:00",

@@ -13075,7 +13075,7 @@
               },
               "body": {
                 "contentType": "application/json",
-                "body": "{\n  \"contractTypeId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"workingDay\": \"Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday\",\n  \"startTime\": \"08:00:00\",\n  \"endTime\": \"15:00:00\",\n  \"floatingStartTime\": \"00:30:00\",\n  \"description\": \"test\"\n}"
+                "body": "{\n  \"staffContractTypeId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"workingDay\": \"Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday\",\n  \"startTime\": \"08:00:00\",\n  \"endTime\": \"15:00:00\",\n  \"floatingStartTime\": \"00:30:00\",\n  \"description\": \"test\"\n}"
               },
               "requestVariables": [],
               "responses": {
@@ -13128,7 +13128,7 @@
               },
               "body": {
                 "contentType": "application/json",
-                "body": "{\n  \"contractTypeId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"workingDay\": \"Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday\",\n  \"startTime\": \"08:00:00\",\n  \"endTime\": \"15:00:00\",\n  \"floatingStartTime\": \"00:30:00\",\n  \"description\": \"test\"\n}"
+                "body": "{\n  \"staffContractTypeId\": \"d6eb621f-6dd0-4cdc-93f5-07f51b249b51\",\n  \"workingDay\": \"Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday\",\n  \"startTime\": \"08:00:00\",\n  \"endTime\": \"15:00:00\",\n  \"floatingStartTime\": \"00:30:00\",\n  \"description\": \"test\"\n}"
               },
               "requestVariables": [],
               "responses": {
